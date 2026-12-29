@@ -1,0 +1,5 @@
+# Host half: composes the local TTS service and its loopback routes.
+# Client half: package.json dsh.client loads ./client into the Web UI.
+- insert:
+    - id: cartethyia-voice
+      name: cartethyia-voice

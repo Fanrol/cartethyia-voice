@@ -1,0 +1,17 @@
+# Local runtime / downloaded engines (never part of the plugin package)
+.local/
+engine/
+runtime/
+models/
+node_modules/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated audio cache (runtime lives under ~/.dsh/cartethyia-voice)
+cache/
+*.part

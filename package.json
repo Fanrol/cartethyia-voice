@@ -1,0 +1,63 @@
+{
+  "name": "cartethyia-voice",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cartethyia (Wuthering Waves) voice pack for DeepSeek Harness — local GPT-SoVITS TTS for DSH replies.",
+  "type": "module",
+  "main": "index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "voices/",
+    "scripts/",
+    "docs/",
+    "locale/",
+    "test/"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check client.js && node --check scripts/setup.mjs && node --check test/smoke.test.mjs",
+    "setup": "node scripts/setup.mjs",
+    "doctor": "node scripts/setup.mjs --check",
+    "test": "node --test test/smoke.test.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "voice",
+    "tts",
+    "gpt-sovits",
+    "cartethyia",
+    "wuthering-waves"
+  ],
+  "license": "MIT"
+}

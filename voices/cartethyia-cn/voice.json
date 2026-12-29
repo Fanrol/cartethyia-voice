@@ -1,0 +1,30 @@
+{
+  "id": "cartethyia-cn",
+  "character": "卡提希娅",
+  "characterEn": "Cartethyia",
+  "game": "鸣潮 / Wuthering Waves",
+  "language": "zh",
+  "languageLabel": "简体中文",
+  "voiceActor": "云鹤追",
+  "displayName": "卡提希娅 · 中配",
+  "reference": "reference.wav",
+  "referenceText": "这一章，就叫《骑士的大丰收》吧？",
+  "referenceTranslation": "Let this chapter be called \"The Knight's Bountiful Harvest\"!",
+  "referenceLine": "获得补给·三",
+  "source": {
+    "site": "鸣潮百科（灰机wiki）",
+    "page": "https://wuwa.huijiwiki.com/wiki/%E5%8D%A1%E6%8F%90%E5%B8%8C%E5%A8%85/%E6%A1%A3%E6%A1%88",
+    "filePage": "https://wuwa.huijiwiki.com/wiki/%E6%96%87%E4%BB%B6:%E5%8D%A1%E6%8F%90%E5%B8%8C%E5%A8%85-%E8%8E%B7%E5%BE%97%E8%A1%A5%E7%BB%99%C2%B7%E4%B8%89.ogg",
+    "fileUrl": "https://huiji-public.huijistatic.com/wuwa/uploads/4/47/%E5%8D%A1%E6%8F%90%E5%B8%8C%E5%A8%85-%E8%8E%B7%E5%BE%97%E8%A1%A5%E7%BB%99%C2%B7%E4%B8%89.ogg",
+    "retrieved": "2026-12-29"
+  },
+  "referenceAudio": {
+    "format": "wav",
+    "sampleRate": 32000,
+    "channels": 1,
+    "durationSeconds": 4.59,
+    "conversion": "OGG Vorbis converted to 32 kHz mono PCM16 with ffmpeg; no pitch, formant, or timing processing."
+  },
+  "license": "Official character voice recording © Kuro Games / the credited voice actor. Included only as a short reference sample for this non-commercial fan project; this project is not affiliated with or endorsed by Kuro Games.",
+  "notes": "Reference audio is a clean in-game character line. GPT-SoVITS uses it as a zero-shot timbre/pronunciation reference; no voice-actor model is distributed by this repository. A longer 10.84 s line (初奏) was evaluated first but the local v2ProPlus checkpoint produced no audio with that reference, so this 4.59 s line is used instead."
+}
